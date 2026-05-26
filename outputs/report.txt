@@ -1,0 +1,24 @@
+
+DATA CLEANING REPROT
+====================
+
+Original Rows: 19
+Cleaned Rows: 15
+
+Remove Rows: 4
+
+Columns:
+date        datetime64[ns]
+product             object
+price              float64
+quantity             int64
+dtype: object
+
+Missing Values:
+date        0
+product     0
+price       0
+quantity    0
+dtype: int64
+
+    

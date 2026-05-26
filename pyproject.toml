@@ -1,0 +1,20 @@
+[project]
+name = "data-cleaning-project"
+version = "0.1.0"
+description = "An automated data cleaning pipeline for messy real-world sales CSV data."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+keywords = ["data-cleaning", "pandas", "csv", "etl", "data-analysis"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Intended Audience :: Developers",
+    "Topic :: Scientific/Engineering :: Information Analysis",
+    "License :: OSI Approved :: MIT License",
+]
+dependencies = [
+    "pandas>=2.3.3",
+]

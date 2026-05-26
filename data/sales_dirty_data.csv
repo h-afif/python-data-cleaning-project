@@ -1,0 +1,24 @@
+date,product,price,quantity
+2024-01-01,     Phone     ,500,tow
+2024-01-02,LAPTOP!  ,,0
+2024-01-12,laptop,600$,1
+2024-01-03,Headphones@,100$,5
+2024-01-03, Headphones  ,100$,5
+2024-01-04, PHONE ,500$,1
+2024-01-05,laptop$,1200,2
+2024-01-06,Tablet3,-300,3
+2024-01-07,,400,
+2024/01/08,Phone%,500,-2
+2024.01.09,Tablet,tow,1
+2024-01-05,laptop,1200,2
+2024-01-13,laptp,600,1
+invalid_date,Phone,500,1
+2024-15-15,laptop,1200$,0
+2024-01-14,fone,500,1
+invalid_date,laptp,500,1
+2024/01/08,Phone%,500,-2
+invalid_date,,,,,,,
+
+
+broken_line
+
